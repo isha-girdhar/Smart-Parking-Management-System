@@ -213,8 +213,8 @@ The simulation verifies:
 - Seven-segment display operation
 - Servo gate control
 - Alert generation
+<img width="660" height="319" alt="Simulation" src="https://github.com/user-attachments/assets/baacea39-6b9e-4ac2-9ba0-55c3e505a41e" />
 
-<img width="660" height="319" alt="Screenshot 2026-08-03 190810" src="https://github.com/user-attachments/assets/6801b12d-27cc-449a-acae-4b07c292e0b5" />
 
 
 ---
@@ -232,8 +232,7 @@ The synthesized RTL design consists of:
 - Display Driver
 - Alert Controller
 
-<img width="750" height="305" alt="Screenshot 2026-08-03 191052" src="https://github.com/user-attachments/assets/e444f126-2cf2-4552-a381-e4cc8392e54b" />
-
+<img width="750" height="305" alt="Schematic" src="https://github.com/user-attachments/assets/f9790dc7-340d-496b-a6c8-f79b9450b27e" />
 
 ---
 
