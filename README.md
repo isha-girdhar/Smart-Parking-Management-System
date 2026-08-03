@@ -3,13 +3,6 @@
 This project implements a **Verilog-based Smart Parking Management System** capable of detecting vehicle entry and exit, automatically allocating the nearest available parking slot, displaying the number of available slots on a seven-segment display, controlling a servo gate, and generating alerts when the parking area is full or an invalid condition is detected. The complete design is modular and synthesizable for FPGA implementation.
 
 ---
-
-## 🚗 Smart Parking Management System in Verilog
-
-The system automates parking management using digital hardware modules. It detects the direction of vehicle movement using two IR sensors, updates parking slot occupancy, identifies the nearest available slot, controls the entry gate through PWM, displays the available parking spaces, and activates alerts whenever required.
-
----
-
 ## 📌 Description
 
 The parking system operates as follows:
@@ -45,7 +38,7 @@ The parking system operates as follows:
 ## 📁 Project Structure
 
 ```text
-Smart-Parking-Management-System/
+Smart-Parking-Management-System
 │
 ├── top_module.v                 # Top-level integration module
 ├── clock_enable_generator.v     # Clock enable generation
@@ -221,7 +214,8 @@ The simulation verifies:
 - Servo gate control
 - Alert generation
 
-*(Insert Simulation_Waveform.png here)*
+<img width="660" height="319" alt="Screenshot 2026-08-03 190810" src="https://github.com/user-attachments/assets/6801b12d-27cc-449a-acae-4b07c292e0b5" />
+
 
 ---
 
@@ -238,15 +232,16 @@ The synthesized RTL design consists of:
 - Display Driver
 - Alert Controller
 
-*(Insert RTL_Schematic.png here)*
+<img width="750" height="305" alt="Screenshot 2026-08-03 191052" src="https://github.com/user-attachments/assets/e444f126-2cf2-4552-a381-e4cc8392e54b" />
+
 
 ---
 
 # 💻 Requirements
 
-- Xilinx Vivado (recommended)
+- Xilinx Vivado
 - Any Verilog simulator (ModelSim, QuestaSim, Icarus Verilog)
-- FPGA development board (optional)
+- FPGA development board
 - Basic understanding of Digital Electronics and Verilog HDL
 
 ---
